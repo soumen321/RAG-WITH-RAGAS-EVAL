@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Project runtime / generated data
+/.chroma/
+/.vectorstore/
+/.cache/
+*.db
+*.sqlite3
+*.log
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local backups
+*.bak
+*.tmp
